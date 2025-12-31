@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+      <!-- Navbar -->
+  <nav class="navbar navbar-expand-md mt-4">
+    <div class="container-sm position-relative">
+      <a class="navbar-brand" href="#">
+        <img src="images/Adeeg logo" alt="EBay_logo" width="180" height="" class="logo-text">
+      </a>
+      <form class="d-flex justify-content-center  col-lg-5 "  role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      </form>
+      <div class="collapse navbar-collapse 
+          " id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ps-md-5 justify-content-md-center main-nav">
+          <li class="nav-item">
+            <a class="nav-link px-3 active" aria-current="page" href="home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3" href="product.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3" href="contact.html">Contact</a>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link px-3" href="login.html">Login</a>
+          </li>
+        </ul>
+      </div>
+      <div class="icon">
+        <button class="btn fs-4 position-relative  " type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasRight" aria-controls="offcanvasRight ">
+          <i class='bx bxs-cart'></i>
+          <span class="counter bg-danger  cart__counter ">0</span>
+        </button>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <!-- Cart-->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasRightLabel">Cart List</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+       <ul class="cart__items">
+        <div class="check_out">
+          <h4>Total Ammount : $</h4>
+          <h4 class="total__cost">0</h4>
+          <button class="btn check_out_btn btn-dark">Checkout</button> 
+        </div>
+      </ul>   
+    </div>
+     </div>
+     <!--image slider start-->
+     <div id="carouselExampleIndicators" class="carousel slide mt-4">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/laptop.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="images/Headphone 2.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="images/camera.jpg" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <!--image slider end-->
+      <!-- Product Page Start -->
+  <section class="products py-5"  >
+    <div class="container-sm">
+      <h1 class="text-center mb-5 mt-5 ">Some Products</h1>
+      <div class="row row-gap-3">
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="1">
+            <img src="images/belt men.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">Suun</h5>
+              <p class="card-text  product__price">$8</p>
+            <a href="#" class="btn btn-dark   btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="2">
+            <img src="images/boots men.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">Kabo buud nin</h5>
+              <p class="card-text  product__price">$15</p>
+            <a href="#" class="btn btn-dark   btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="3">
+            <img src="images/iphone14.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">iphone 14</h5>
+              <p class="card-text  product__price">$2500</p>
+            <a href="#" class="btn  btn-dark  btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="4">
+            <img src="images/jacket.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">Jaakad</h5>
+              <p class="card-text  product__price">$25</p>
+            <a href="#" class="btn btn-dark   btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="5">
+            <img src="images/laptop lenovo.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">Lenovo</h5>
+              <p class="card-text  product__price">$1300</p>
+            <a href="#" class="btn btn-dark   btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="6">
+            <img src="images/samsung S24.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">S24 samsung</h5>
+              <p class="card-text  product__price">$2300</p>
+            <a href="#" class="btn btn-dark  btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="7">
+            <img src="images/man shirt.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">Shaati nin</h5>
+              <p class="card-text  product__price">$40</p>
+            <a href="#" class="btn btn-dark  btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-md-3 col-lg-3">
+          <div class="card product">
+             <input type="hidden" name="" id="product__id" value="8">
+            <img src="images/surwaal.jpg" id="image"  class="card-img-top" alt="...">
+              <h5 class="card-title product__name">Surwaal</h5>
+              <p class="card-text  product__price">$18</p>
+            <a href="#" class="btn btn-dark   btn__add__to__cart">Add Cart</a>
+          </div>
+        </div>
+
+            </div>
+      </div>
+  </section>
+   <!-- Product Page End -->
+
+  <!-- footer section start -->
+  <footer class="  py-5">
+    <div class="container-sm">
+      <div class="row">
+        <div class="col-sm-6 col-md-4">
+          <h4 class="text-white">Group D Main Office</h4>
+          <p class="text-white" style="font-size: 14px; font-weight:100;">
+            Ebay Office1, Suuqbacaad, Mogadishu
+          </p>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Ebay Office2, Bakaaro, Mogadishu
+          </p>
+          <p  class="text-white" style="font-size: 14px; font-weight:100;">
+            Ebay Office3, Taleex, Mogadishu
+          </p>
+        </div>
+        
+        <div class="col-sm-6 col-md-4">
+          <h4 class="text-white">Product Page</h4>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Electronics
+          </p>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Man Clothes
+          </p>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Woman Clothes
+          </p> 
+        </div>
+
+        <div class="col-sm-6 col-md-4">
+          <h4 class="text-white">POLICES</h4>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Delivery Terms
+          </p>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Payment Terms
+          </p>
+          <p  class="text-white"style="font-size: 14px; font-weight:100;">
+            Terms Of Use
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+ <!-- footer section End -->
+  <script src="ebay.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script>
+    const cards = document.querySelectorAll(".card");
+  cards.forEach((card) => {
+  card.addEventListener("mouseover", () => {
+    card.style.cssText="box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); color:#007bff"
+    card.style.transform = "scale(1.1)";
+  });
+  
+  card.addEventListener("mouseout", () => {
+    card.style.transform = "scale(0.9)";
+    card.style.cssText="color:black";
+      });
+    });
+  </script>
+</body>
+</html>
